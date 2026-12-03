@@ -123,6 +123,29 @@ dt { font-weight: 700; margin-top: 1.1rem; }
 dt:first-child { margin-top: 0; }
 dd { margin: 0.2rem 0 0; color: var(--muted); }
 
+/* Content and marketing */
+.content .intro { max-width: 62ch; margin: 0 0 1.25rem; color: var(--muted); }
+.content > h3 { margin-top: 3rem; margin-bottom: 0.75rem; }
+.posts {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.posts img { width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+.reel {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) 1fr;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  align-items: center;
+  margin-top: 4rem;
+}
+.reel video { width: 100%; height: auto; border-radius: 12px; background: #05070c; display: block; }
+.reel h3 { margin-bottom: 0.75rem; }
+.reel p { color: var(--muted); max-width: 44ch; margin: 0; }
+
 /* Story, tools, contact */
 .story p { max-width: 62ch; margin: 0 0 1.25rem; }
 .tools dl { display: grid; grid-template-columns: 14rem 1fr; gap: 1.1rem 2rem; }
@@ -149,6 +172,9 @@ footer p { margin: 0; }
   .case, .case.flip { grid-template-columns: 1fr; }
   .case.flip .shots { order: 0; }
   .tools dl { grid-template-columns: 1fr; gap: 0.2rem; }
+  .posts { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+  .reel { grid-template-columns: 1fr; }
+  .reel video { max-width: 300px; }
   .tools dd { margin-bottom: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
